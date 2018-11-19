@@ -1,0 +1,17 @@
+Development Software
+
+Required
+
+Java
+
+Java SE 8u192 Development Kit
+https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+Setting JAVA_HOME
+https://javatutorial.net/set-java-home-windows-10
+
+
+IDE
+
+VS Code Install for Robotics
+https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code
