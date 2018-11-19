@@ -19,9 +19,16 @@
 
 [https://code.visualstudio.com](https://code.visualstudio.com)
 
+
 **VS Code Install for Robotics**
 
 [https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code](https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code)
+
+
+**Current Robotics Plugin**
+
+[https://github.com/wpilibsuite/vscode-wpilib/releases](https://github.com/wpilibsuite/vscode-wpilib/releases)
+
 
 ## Good to Have
 
