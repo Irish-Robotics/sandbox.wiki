@@ -12,11 +12,15 @@ When looking at laptop specifications, it is a balancing act between various com
 
 ## Ports and Connections
 
+## Software Needs
+
 ## Price
 
-# Software Needs
+# Potential Laptops (names and URLs)
 
-# Potential Laptops
+* Dell
+* Lenovo
+* etc.
 
 
 
