@@ -16,7 +16,9 @@ When looking at laptop specifications, it is a balancing act between various com
 
 ## Price
 
-# Potential Laptops (names and URLs)
+# Potential Laptops
+
+Please include: name, specific model number, link to laptop, and price.
 
 * Dell
 * Lenovo
